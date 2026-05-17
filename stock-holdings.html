@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock Holdings Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="eyebrow">Stock Holdings Analysis</p>
+      <h1>Trump OGE Stock Cross-Check</h1>
+      <p class="subtitle">
+        Dashboard-style summary of retained and sale-activity stock holdings based on reported
+        transaction ranges and estimated exposure logic.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="summary-grid">
+      <div class="metric">
+        <span id="totalTickers">0</span>
+        <p>Tracked tickers</p>
+      </div>
+      <div class="metric">
+        <span id="retainedCount">0</span>
+        <p>Likely retained / unclear exits</p>
+      </div>
+      <div class="metric">
+        <span id="saleActivityCount">0</span>
+        <p>With sale activity</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading">
+        <h2>Top Holdings Sample</h2>
+        <input type="text" id="stockSearch" placeholder="Search ticker or company..." />
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Ticker</th>
+              <th>Company</th>
+              <th>Theme</th>
+              <th>Price</th>
+              <th>Buy/Sell</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="stockTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Interpretation</h2>
+      <p>
+        The analysis treats OGE transaction ranges as approximate exposure indicators rather than
+        confirmed share counts. A security is kept in the working list when sale activity does not
+        clearly prove a full exit. This dashboard demonstrates financial data organization,
+        classification logic, and portfolio-style reporting.
+      </p>
+    </section>
+
+    <a class="back-link" href="index.html">Back to main dashboard</a>
+  </main>
+
+  <script src="stock-holdings.js"></script>
+</body>
+</html>

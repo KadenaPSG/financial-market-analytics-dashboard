@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI China Market Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="eyebrow">AI + China Market Analytics</p>
+      <h1>AI / China Leveraged Plays & Market Reaction</h1>
+      <p class="subtitle">
+        Dashboard-style summary of AI-linked ETFs, infrastructure beneficiaries, and companies
+        responding to U.S.-China market sentiment.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="summary-grid">
+      <div class="metric">
+        <span id="aiCount">0</span>
+        <p>AI-linked plays</p>
+      </div>
+      <div class="metric">
+        <span id="avgMove">0%</span>
+        <p>Average move</p>
+      </div>
+      <div class="metric">
+        <span id="positiveMovers">0</span>
+        <p>Positive movers</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading">
+        <h2>AI / China Leveraged Plays</h2>
+        <button id="sortRiskButton">Sort by Move</button>
+      </div>
+      <div id="aiCards" class="analytics-grid"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Delegation Company Market Reaction</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Ticker</th>
+              <th>Move</th>
+            </tr>
+          </thead>
+          <tbody id="reactionTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Key Takeaway</h2>
+      <p>
+        The AI investment narrative is broader than chips alone. The infrastructure stack includes
+        compute, networking, memory, cooling, power, servers, and AI hosting. This dashboard
+        demonstrates market tracking, risk classification, ranking, and investment-theme analysis.
+      </p>
+    </section>
+
+    <a class="back-link" href="index.html">Back to main dashboard</a>
+  </main>
+
+  <script src="ai-china-report.js"></script>
+</body>
+</html>
